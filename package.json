@@ -1,5 +1,5 @@
 {
-	"name": "mcp-server-tembo",
+	"name": "@iflow-mcp/mcp-server-tembo",
 	"version": "0.0.0",
 	"description": "A MCP server or the Tembo Cloud platform API",
 	"repository": {

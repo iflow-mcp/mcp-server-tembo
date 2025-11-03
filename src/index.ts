@@ -14,7 +14,7 @@ export const isAllowedTool = (name: string): name is ToolName => {
 };
 
 export const temboClient = createDefaultApiClient({
-	apiKey: process.env.TEMPO_API_KEY!,
+	apiKey: process.env.TEMBO_API_KEY!,
 });
 
 const server = new Server(
